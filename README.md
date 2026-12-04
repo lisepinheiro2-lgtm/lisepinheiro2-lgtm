@@ -1,4 +1,6 @@
+
 <img width="100%" alt="Lise Pinheiro — Développement logiciel, back-end et sécurité applicative" src="assets/banniere-developpement-logiciel.png" />
+
 
 # Lise Pinheiro 👋
 
