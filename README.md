@@ -1,5 +1,4 @@
-
-<img width="2171" height="724" alt="Lise Pinheiro — Développement logiciel, back-end et sécurité applicative" src="https://raw.githubusercontent.com/lisepinheiro2-lgtm/lisepinheiro2-lgtm/main/assets/banniere-java-backend-appsec.png" />
+<img width="100%" alt="Lise Pinheiro — Développement logiciel, back-end et sécurité applicative" src="assets/banniere-developpement-logiciel.png" />
 
 # Lise Pinheiro 👋
 
